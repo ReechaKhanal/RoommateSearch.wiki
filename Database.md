@@ -1,26 +1,31 @@
-
-***
 User
-* Name
-* Gender
-* Age
-* Occupation
-* Image
-* Reviews
-* Preferences
+| Variable | Datatype | Description |
+| --- | --- | --- |
+| Name | String | The name of the user
+| Gender | String | 
+| Age | Number | Age in years 
+| Occupation | String | One amongst the given set of occupations
+| Image |
+| Reviews | Review | 
+| Preferences | Preferences | User choices |
+| Place | Place | Null if looking for a place |
 
 Place
-* Location
-* Number of Bedrooms
-* Price
-* Number of empty rooms
-* Photographs of the rooms
+| Variable | Datatype | Description |
+| --- | --- | --- |
+| Location | Location | Stores long and lat of the place. |
+| Price | Number | 
+| Bedrooms | Number | Number of bedrooms |
+| Image | 
+| Description | PDesciption | Detailed info of the Place
+| Rooms | Number | Number of available rooms
 
 Preferences
-* Gender
-* Drinking
-* Smoking
-* Quite time
-* Pets
-* Occupation
-***
+| Variable | Datatype | Description |
+| --- | --- | --- |
+| Gender | String |
+| Drinking | Boolean |
+| Smoking | Boolean |
+| Quite time | String | From a set of available options
+| Pets | Boolean | 
+| Occupation | Array | Set of acceptable occupation
