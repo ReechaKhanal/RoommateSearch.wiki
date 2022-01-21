@@ -1,3 +1,5 @@
+
+***
 User
 * Name
 * Gender
@@ -5,12 +7,15 @@ User
 * Occupation
 * Image
 * Reviews
+* Preferences
+
 Place
 * Location
 * Number of Bedrooms
 * Price
 * Number of empty rooms
 * Photographs of the rooms
+
 Preferences
 * Gender
 * Drinking
@@ -18,3 +23,4 @@ Preferences
 * Quite time
 * Pets
 * Occupation
+***
