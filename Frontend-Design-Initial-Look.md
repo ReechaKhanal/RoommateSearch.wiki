@@ -1,1 +1,1 @@
-![Inital Look Frontned](https://drive.google.com/file/d/1UDDhcj_yX3ZHHObqW4JUx-ribvFceG53/view?usp=sharing)[Initial Look Picture](https://drive.google.com/file/d/1UDDhcj_yX3ZHHObqW4JUx-ribvFceG53/view?usp=sharing)
+[Initial Look Picture](https://drive.google.com/file/d/1UDDhcj_yX3ZHHObqW4JUx-ribvFceG53/view?usp=sharing)
