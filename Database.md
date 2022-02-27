@@ -4,6 +4,7 @@ User
 | Name | String | The name of the user
 | Gender | String | 
 | Age | Number | Age in years 
+| Contact | Number | 10 Digit phone number
 | Occupation | String | One amongst the given set of occupations
 | Image |
 | Reviews | Review | 
@@ -18,7 +19,7 @@ Place
 | Bedrooms | Number | Number of bedrooms |
 | Image | 
 | Description | PDesciption | Detailed info of the Place
-| Rooms | Number | Number of available rooms
+| Rooms | Number | number of available rooms
 
 Preferences
 | Variable | Datatype | Description |
