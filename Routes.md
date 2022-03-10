@@ -48,7 +48,7 @@ If valid login, a cookie is sent
 }
 ```
 # POST user sign up
-Allows the creation of a new user and add them to the database
+Allows the creation of a new user and adds them to the database
 ```
 POST /sign_Up
 ```
