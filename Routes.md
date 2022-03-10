@@ -14,7 +14,7 @@ Response:
     "Place_id" : int
 }
 ```
-# Post user login
+# POST user login
 Verifies user's login and returns a cookie
 ```
 POST /login
