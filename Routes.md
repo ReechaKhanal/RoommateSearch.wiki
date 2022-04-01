@@ -11,7 +11,8 @@ Response:
     "gender" : string,
     "age" : int,
     "occupation" : string,
-    "Place_id" : int
+    "image" : string,
+    "Place_var" : Place
 }
 ```
 # POST user login
@@ -42,9 +43,7 @@ If valid login, a cookie is sent
 {
     "name" : "token",
     "value" : JWTToken,
-    "expires" : expirationTime,
-    "httpOnly" : true,
-    "secure" : true,
+    "expires" : expirationTime
 }
 ```
 # POST user sign up
@@ -60,6 +59,7 @@ Request:
     "gender" : string,
     "age" : int,
     "occupation" : string,
+    "image" : string,
     "place_id" : int,
     "login_var" : {
         "email" : string,
@@ -87,3 +87,30 @@ If valid sign up, a cookie is sent
     "secure" : true,
 }
 ```
+# GET /getLoggedInUser
+Retrieves the currently logged in user's info
+
+Response:
+
+If the user has a valid cookie:
+```
+HTTP: 200
+{
+    "id" : int,
+    "name" : string,
+    "gender" : string,
+    "age" : int,
+    "occupation" : string,
+    "image" : string,
+    "place_id" : int,
+    "login_var" : {
+        "email" : string, 
+    }
+}
+```
+If the user has an invalid cookie:
+```
+400 Invalid login token
+```
+# WS /ws
+Creates a web-socket for chat communication
