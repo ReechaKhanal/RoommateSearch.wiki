@@ -12,7 +12,8 @@ Response:
     "age" : int,
     "occupation" : string,
     "image" : string,
-    "Place_var" : Place
+    "phNumer" : string,
+    "hasPlace" : bool
 }
 ```
 # POST user login
@@ -60,7 +61,8 @@ Request:
     "age" : int,
     "occupation" : string,
     "image" : string,
-    "place_id" : int,
+    "phNumer" : string,
+    "hasPlace" : bool
     "login_var" : {
         "email" : string,
         "password" : string   
@@ -82,14 +84,14 @@ If valid sign up, a cookie is sent
 {
     "name" : "token",
     "value" : JWTToken,
-    "expires" : expirationTime,
-    "httpOnly" : true,
-    "secure" : true,
+    "expires" : expirationTime
 }
 ```
-# GET /getLoggedInUser
+# GET logged in user
 Retrieves the currently logged in user's info
-
+```
+GET /getLoggedInUser
+```
 Response:
 
 If the user has a valid cookie:
@@ -102,7 +104,8 @@ HTTP: 200
     "age" : int,
     "occupation" : string,
     "image" : string,
-    "place_id" : int,
+    "phNumer" : string,
+    "hasPlace" : bool
     "login_var" : {
         "email" : string, 
     }
@@ -112,5 +115,35 @@ If the user has an invalid cookie:
 ```
 400 Invalid login token
 ```
+# GET filtered data by distance
+filter's users based on x distance from a given location
+```
+GET /getFilterDistance
+```
+URL parameters:
+```
+latitude,
+longitude,
+distance
+```
+Responses:
+If a certain URL parameter could not parsed
+```
+400 could not parse x
+```
+If successful, an array of user's are sent
+```
+200
+{
+    "id" : int,
+    "name" : string,
+    "gender" : string,
+    "age" : int,
+    "occupation" : string,
+    "image" : string,
+    "phNumer" : string,
+    "hasPlace" : bool
+}[]
+``` 
 # WS /ws
 Creates a web-socket for chat communication
